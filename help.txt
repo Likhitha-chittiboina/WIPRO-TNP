@@ -1,7 +1,0 @@
-java --version
-javac hello.java
-java hello
-
-git add .
-git commit -m "random message"
-git push 
